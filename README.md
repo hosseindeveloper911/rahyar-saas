@@ -1,78 +1,281 @@
-# RAHYAR | راهیار
+# 🚀 RAHYAR | راهیار
+### Your Life, Better Organized.
 
-### Personal Productivity & Task Management SaaS
-
-RAHYAR is a Persian, web-based productivity platform designed to help users organize their daily activities, build consistent habits, manage personal goals, and improve focus.
-
-## ✨ Features
-
-- **Dashboard:** Personal productivity overview.
-- **Task Management:** Create, organize, prioritize, and track tasks.
-- **Habit Tracking:** Build and monitor daily habits.
-- **Goal Management:** Set personal goals and track progress.
-- **Notes:** Create, organize, and pin personal notes.
-- **Pomodoro Timer:** Improve focus through timed work sessions.
-- **Performance Reports:** Review productivity progress.
-- **Hafez Fortune:** An additional Persian cultural feature.
-- **Subscription Plans:** Free, Plus, Pro, and Business plans.
-- **Order Management:** Submit and track subscription orders.
-- **Admin Dashboard:** Manage users, orders, and platform statistics.
-
-## 🛠️ Technologies
-
-- PHP 8+
-- JavaScript (Vanilla JS)
-- HTML5
-- CSS3
-- SQLite
-- PDO
-- Progressive Web App (PWA)
-
-## 🔐 Security
-
-- Password hashing using PHP password_hash.
-- Session-based authentication.
-- CSRF protection.
-- Login attempt rate limiting.
-- Server-side administrator authorization.
-
-## 🎨 Interface
-
-- Persian language (RTL)
-- Responsive design
-- Light and dark themes
-- PWA support
-
-## 🚀 Installation
-
-1. Download or clone this repository.
-2. Place the project inside your PHP web server directory.
-3. Make sure PHP 8+ and PDO SQLite are enabled.
-4. Configure `config.php`.
-5. Ensure the `data/` directory is writable by PHP.
-6. Open `http://localhost/rahyar-saas/`.
-
-## 📁 Project Structure
-
-- `index.html` – Public landing page
-- `app.html` – User application
-- `admin.html` – Admin dashboard
-- `api.php` – Backend API
-- `config.php` – Application configuration
-- `assets/` – CSS, JavaScript, and icons
-- `data/` – SQLite database
-
-## 📌 Project Status
-
-Development version – Requires testing before production deployment.
-
-## 👨‍💻 Developer
-
-**Hossein**  
-Full-Stack Web Developer
-
-Email: hosseincode127@gmail.com
+<p align="center">
+  <strong>A Persian SaaS Productivity Platform</strong>
+  <br>
+  مدیریت هوشمند وظایف، عادت‌ها و اهداف شخصی
+</p>
 
 ---
 
-*RAHYAR — Organize your life, one step at a time.*
+## 🌟 معرفی پروژه
+
+**RAHYAR (راهیار)** یک پلتفرم نرم‌افزاری تحت وب با رویکرد SaaS است که با هدف بهبود مدیریت زمان، افزایش بهره‌وری و سازمان‌دهی فعالیت‌های روزانه طراحی شده است.
+
+این پلتفرم به کاربران کمک می‌کند تا وظایف روزانه خود را مدیریت کنند، عادت‌های مثبت بسازند، اهداف شخصی خود را دنبال کنند و فعالیت‌هایشان را در یک محیط یکپارچه سازمان‌دهی کنند.
+
+راهیار با رابط کاربری فارسی و پشتیبانی از راست‌چین (RTL)، تجربه‌ای مناسب برای کاربران فارسی‌زبان فراهم می‌کند.
+
+## ✨ امکانات و قابلیت‌ها
+
+### 👤 پنل کاربری
+- داشبورد مدیریت فعالیت‌های شخصی
+- مدیریت و سازمان‌دهی وظایف
+- برنامه‌ریزی و پیگیری اهداف
+- مدیریت عادت‌های روزانه
+- ابزارهای افزایش تمرکز و بهره‌وری
+- مدیریت اطلاعات و فعالیت‌های کاربر
+
+### 📊 مدیریت و بهره‌وری
+- سازمان‌دهی فعالیت‌های روزانه
+- پیگیری پیشرفت اهداف
+- مدیریت برنامه‌های شخصی
+- مشاهده اطلاعات و گزارش‌های مرتبط با فعالیت‌ها
+
+### 💎 سیستم SaaS
+- ساختار نرم‌افزاری مبتنی بر اشتراک
+- پلن‌های اشتراکی
+- سیستم سفارش و مدیریت اشتراک‌ها
+- قابلیت مدیریت خدمات از طریق پنل مدیریت
+
+### 🛠️ پنل مدیریت
+- مدیریت بخش‌های مدیریتی سامانه
+- مدیریت کاربران و اطلاعات مرتبط
+- مدیریت سفارش‌ها و اشتراک‌ها
+
+### 🎨 تجربه کاربری
+- رابط کاربری فارسی
+- پشتیبانی از RTL
+- طراحی واکنش‌گرا (Responsive)
+- پشتیبانی از قابلیت‌های PWA
+- رابط کاربری مناسب دسکتاپ و موبایل
+
+---
+
+## 🖥️ تصاویر پروژه
+
+تصاویر زیر از محیط واقعی پروژه در پوشه `screenshots` قرار می‌گیرند.
+
+### Dashboard
+![RAHYAR Dashboard](screenshots/dashboard.png)
+
+### Task Management
+![RAHYAR Tasks](screenshots/tasks.png)
+
+### Habit Tracking
+![RAHYAR Habits](screenshots/habits.png)
+
+### Goals Management
+![RAHYAR Goals](screenshots/goals.png)
+
+### Admin Panel
+![RAHYAR Admin](screenshots/admin.png)
+
+---
+
+## 🧰 تکنولوژی‌های استفاده‌شده
+
+| Technology | Purpose |
+|---|---|
+| PHP | Backend Development |
+| JavaScript | Frontend Interactions |
+| HTML5 | Application Structure |
+| CSS3 | UI Design |
+| SQLite | Database |
+| PDO | Database Connectivity |
+| PWA | Progressive Web App Support |
+| Apache | Web Server |
+
+---
+
+## 📁 ساختار پروژه
+
+```text
+rahyar-saas/
+│
+├── admin.html
+├── app.html
+├── index.html
+├── index.php
+├── api.php
+│
+├── config.example.php
+├── config.php
+│
+├── manifest.webmanifest
+├── sw.js
+├── .htaccess
+│
+├── assets/
+│   ├── app.js
+│   ├── style.css
+│   └── icons/
+│
+├── data/
+│
+├── screenshots/
+│   ├── dashboard.png
+│   ├── tasks.png
+│   ├── habits.png
+│   ├── goals.png
+│   └── admin.png
+│
+└── README.md
+```
+
+*این ساختار نمای کلی فایل‌های شناخته‌شده پروژه است؛ ممکن است فایل‌ها و پوشه‌های دیگری نیز وجود داشته باشند.*
+
+---
+
+## ⚙️ پیش‌نیازهای نصب
+
+برای اجرای پروژه به موارد زیر نیاز دارید:
+
+- Windows یا Linux
+- XAMPP یا محیط مشابه
+- Apache Web Server
+- PHP
+- فعال بودن افزونه PDO SQLite در PHP
+- مرورگر به‌روز مانند Google Chrome یا Firefox
+
+نسخه PHP باید با کدهای پروژه سازگار باشد.
+
+---
+
+## 🚀 راهنمای نصب و اجرا
+
+### روش اول: اجرای پروژه با XAMPP
+
+**مرحله ۱ — دریافت پروژه**
+
+مخزن را با دستور زیر دریافت کنید:
+
+```bash
+git clone https://github.com/hosseindevveloper911/rahyar-saas.git
+```
+
+یا از گزینه Code در GitHub فایل ZIP پروژه را دریافت کنید.
+
+**مرحله ۲ — انتقال فایل‌ها**
+
+پوشه پروژه را در مسیر زیر قرار دهید:
+
+```text
+C:\xampp\htdocs\rahyar-saas
+```
+
+**مرحله ۳ — راه‌اندازی Apache**
+
+برنامه XAMPP Control Panel را اجرا کنید و سرویس Apache را Start کنید.
+
+**مرحله ۴ — بررسی تنظیمات**
+
+فایل نمونه تنظیمات را بررسی کنید:
+
+```text
+config.example.php
+```
+
+در صورت نیاز، آن را طبق ساختار تنظیمات برنامه به فایل زیر تبدیل کنید:
+
+```text
+config.php
+```
+
+مقادیر موردنیاز را مطابق توضیحات داخل فایل تنظیمات وارد کنید.
+
+**مرحله ۵ — بررسی پایگاه داده**
+
+اطمینان حاصل کنید که افزونه PDO SQLite در PHP فعال است و پوشه موردنیاز برای ذخیره اطلاعات، دسترسی نوشتن دارد.
+
+اگر پروژه نیازمند راه‌اندازی اولیه دیتابیس است، مراحل تعریف‌شده در کد یا مستندات نصب آن را اجرا کنید.
+
+**مرحله ۶ — اجرای برنامه**
+
+مرورگر را باز کنید و آدرس زیر را وارد کنید:
+
+```text
+http://localhost/rahyar-saas/
+```
+
+اکنون می‌توانید برنامه را در محیط محلی اجرا کنید.
+
+---
+
+## 🗄️ پایگاه داده
+
+راهیار از SQLite برای ذخیره‌سازی اطلاعات استفاده می‌کند.
+
+فایل‌ها و اطلاعات پایگاه داده باید در مسیر مناسب پروژه نگهداری شوند.
+
+نکات مهم:
+
+- از اطلاعات کاربران محافظت کنید.
+- از دیتابیس نسخه پشتیبان تهیه کنید.
+- فایل دیتابیس واقعی و اطلاعات خصوصی را در مخزن عمومی منتشر نکنید.
+- مجوزهای دسترسی پوشه داده را بررسی کنید.
+
+---
+
+## 🔐 نکات امنیتی
+
+برای استفاده امن از پروژه:
+
+- اطلاعات ورود و رمزهای عبور را در GitHub منتشر نکنید.
+- کلیدهای API را در فایل‌های عمومی قرار ندهید.
+- فایل‌های تنظیمات خصوصی را از Git خارج کنید.
+- از Prepared Statements برای عملیات پایگاه داده استفاده کنید.
+- دسترسی به پنل مدیریت را کنترل کنید.
+- در محیط عملیاتی از HTTPS استفاده کنید.
+- از اطلاعات پایگاه داده نسخه پشتیبان داشته باشید.
+
+---
+
+## 🌐 انتشار روی هاست
+
+برای راه‌اندازی در محیط واقعی:
+
+1. هاست سازگار با PHP و SQLite تهیه کنید.
+2. فایل‌های پروژه را در مسیر مناسب هاست قرار دهید.
+3. تنظیمات خصوصی برنامه را ایجاد کنید.
+4. دسترسی نوشتن پوشه داده را بررسی کنید.
+5. تنظیمات Apache و فایل `.htaccess` را بررسی کنید.
+6. آدرس دامنه را به پروژه متصل کنید.
+7. HTTPS را فعال کنید.
+8. عملکرد برنامه را در محیط واقعی بررسی کنید.
+
+---
+
+## 📌 وضعیت توسعه پروژه
+
+RAHYAR یک پروژه در حال توسعه است.
+
+قابلیت‌ها و بهبودهای جدید می‌توانند در نسخه‌های آینده اضافه شوند.
+
+---
+
+## 👨‍💻 توسعه‌دهنده
+
+**Hossein**
+
+Full-Stack Web Developer
+
+- GitHub: https://github.com/hosseindevveloper911
+- Email: hosseincode127@gmail.com
+
+---
+
+## 📬 ارتباط و پیشنهادها
+
+برای گزارش مشکلات، پیشنهاد قابلیت‌های جدید یا همکاری می‌توانید از بخش Issues مخزن GitHub استفاده کنید.
+
+---
+
+<p align="center">
+  <strong>RAHYAR</strong>
+  <br>
+  Your Life, Better Organized.
+  <br><br>
+  Built with ❤️ by Hossein
+</p>
