@@ -62,7 +62,7 @@ Screenshot 2026-12-14 071712.png" width="48%">
 <p align="center">
   <img src="./screenshots/
 Screenshot 2026-12-14 071754.png" width="48%">
-  <img src="./screenshots/Screenshot 2026-12-14 071829.png" width="48%">
+  <img src="./screenshots/Screenshot 2026-12.png" width="48%">
  <img src="./screenshots/
 Screenshot 2026-12-14 071807.png" width="48%">
 
