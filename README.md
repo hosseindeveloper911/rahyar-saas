@@ -125,7 +125,7 @@ Before installing RAHYAR, make sure you have:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/hosseindevveloper911/rahyar-saas.git
+git clone https://github.com/hosseindeveloper911/rahyar-saas.git
 ```
 
 ### 2. Move the Project
@@ -212,7 +212,7 @@ RAHYAR is an evolving project, with future improvements and additional capabilit
 
 Full-Stack Web Developer
 
-- GitHub: [hosseindevveloper911](https://github.com/hosseindevveloper911)
+- GitHub: [hosseindeveloper911](https://github.com/hosseindeveloper911)
 - Email: hosseincode127@gmail.com
 
 ## 📬 Contact
