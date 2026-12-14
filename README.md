@@ -1,274 +1,194 @@
 # 🚀 RAHYAR | راهیار
+
 ### Your Life, Better Organized.
 
 <p align="center">
-  <strong>A Persian SaaS Productivity Platform</strong>
+  A Persian SaaS Productivity Platform
   <br>
-  مدیریت هوشمند وظایف، عادت‌ها و اهداف شخصی
+  Smart Planning • Productivity • Task Management
 </p>
 
 ---
 
-## 🌟 معرفی پروژه
+## 🌟 About RAHYAR
 
-**RAHYAR (راهیار)** یک پلتفرم نرم‌افزاری تحت وب با رویکرد SaaS است که با هدف بهبود مدیریت زمان، افزایش بهره‌وری و سازمان‌دهی فعالیت‌های روزانه طراحی شده است.
+**RAHYAR (راهیار)** is a web-based productivity and management platform designed to help users organize their daily activities, manage tasks, track personal goals, and improve their productivity.
 
-این پلتفرم به کاربران کمک می‌کند تا وظایف روزانه خود را مدیریت کنند، عادت‌های مثبت بسازند، اهداف شخصی خود را دنبال کنند و فعالیت‌هایشان را در یک محیط یکپارچه سازمان‌دهی کنند.
+Built with a focus on Persian-speaking users, RAHYAR provides a Persian-friendly experience with RTL interface support.
 
-راهیار با رابط کاربری فارسی و پشتیبانی از راست‌چین (RTL)، تجربه‌ای مناسب برای کاربران فارسی‌زبان فراهم می‌کند.
+The project aims to bring essential productivity tools together in one unified platform.
 
-## ✨ امکانات و قابلیت‌ها
+## ✨ Features
 
-### 👤 پنل کاربری
-- داشبورد مدیریت فعالیت‌های شخصی
-- مدیریت و سازمان‌دهی وظایف
-- برنامه‌ریزی و پیگیری اهداف
-- مدیریت عادت‌های روزانه
-- ابزارهای افزایش تمرکز و بهره‌وری
-- مدیریت اطلاعات و فعالیت‌های کاربر
+- 📊 Productivity Dashboard
+- ✅ Task Management
+- 🎯 Goal Management
+- 🔄 Habit Tracking
+- 📝 Personal Organization
+- ⏱️ Productivity and Focus Tools
+- 👤 User Management
+- 💎 Subscription Management
+- 🛠️ Administrative Panel
+- 🇮🇷 Persian Language Support
+- ↔️ RTL Interface
+- 📱 Responsive Design
+- 🌐 PWA Support
 
-### 📊 مدیریت و بهره‌وری
-- سازمان‌دهی فعالیت‌های روزانه
-- پیگیری پیشرفت اهداف
-- مدیریت برنامه‌های شخصی
-- مشاهده اطلاعات و گزارش‌های مرتبط با فعالیت‌ها
+## 🖥️ Project Screenshots
 
-### 💎 سیستم SaaS
-- ساختار نرم‌افزاری مبتنی بر اشتراک
-- پلن‌های اشتراکی
-- سیستم سفارش و مدیریت اشتراک‌ها
-- قابلیت مدیریت خدمات از طریق پنل مدیریت
+Explore the complete collection of RAHYAR screenshots:
 
-### 🛠️ پنل مدیریت
-- مدیریت بخش‌های مدیریتی سامانه
-- مدیریت کاربران و اطلاعات مرتبط
-- مدیریت سفارش‌ها و اشتراک‌ها
+**[📸 View All Project Screenshots](screenshots/)**
 
-### 🎨 تجربه کاربری
-- رابط کاربری فارسی
-- پشتیبانی از RTL
-- طراحی واکنش‌گرا (Responsive)
-- پشتیبانی از قابلیت‌های PWA
-- رابط کاربری مناسب دسکتاپ و موبایل
+All project screenshots are available in the `screenshots` directory.
 
----
+## 🧰 Technology Stack
 
-## 🖥️ تصاویر پروژه
-
-تصاویر زیر از محیط واقعی پروژه در پوشه `screenshots` قرار می‌گیرند.
-
-### Dashboard
-![RAHYAR Dashboard](screenshots/dashboard.png)
-
-### Task Management
-![RAHYAR Tasks](screenshots/tasks.png)
-
-### Habit Tracking
-![RAHYAR Habits](screenshots/habits.png)
-
-### Goals Management
-![RAHYAR Goals](screenshots/goals.png)
-
-### Admin Panel
-![RAHYAR Admin](screenshots/admin.png)
-
----
-
-## 🧰 تکنولوژی‌های استفاده‌شده
-
-| Technology | Purpose |
+| Technology | Usage |
 |---|---|
 | PHP | Backend Development |
-| JavaScript | Frontend Interactions |
+| JavaScript | Frontend Functionality |
 | HTML5 | Application Structure |
-| CSS3 | UI Design |
+| CSS3 | User Interface |
 | SQLite | Database |
 | PDO | Database Connectivity |
-| PWA | Progressive Web App Support |
 | Apache | Web Server |
+| PWA | Progressive Web App |
 
----
-
-## 📁 ساختار پروژه
+## 📁 Project Structure
 
 ```text
 rahyar-saas/
 │
-├── admin.html
-├── app.html
-├── index.html
-├── index.php
-├── api.php
-│
-├── config.example.php
-├── config.php
-│
-├── manifest.webmanifest
-├── sw.js
-├── .htaccess
-│
 ├── assets/
-│   ├── app.js
-│   ├── style.css
-│   └── icons/
+│
+├── screenshots/
 │
 ├── data/
 │
-├── screenshots/
-│   ├── dashboard.png
-│   ├── tasks.png
-│   ├── habits.png
-│   ├── goals.png
-│   └── admin.png
-│
-└── README.md
+├── README.md
+├── .gitignore
+├── .htaccess
+├── index.html
+├── index.php
+├── app.html
+├── admin.html
+├── api.php
+├── manifest.webmanifest
+└── sw.js
 ```
 
-*این ساختار نمای کلی فایل‌های شناخته‌شده پروژه است؛ ممکن است فایل‌ها و پوشه‌های دیگری نیز وجود داشته باشند.*
+*This is a simplified overview. Additional project files and directories may exist.*
 
----
+## ⚙️ Requirements
 
-## ⚙️ پیش‌نیازهای نصب
+Before installing RAHYAR, make sure you have:
 
-برای اجرای پروژه به موارد زیر نیاز دارید:
-
-- Windows یا Linux
-- XAMPP یا محیط مشابه
+- Windows or Linux
+- PHP compatible with the project
 - Apache Web Server
-- PHP
-- فعال بودن افزونه PDO SQLite در PHP
-- مرورگر به‌روز مانند Google Chrome یا Firefox
+- XAMPP or another PHP development environment
+- PDO SQLite extension enabled
+- A modern web browser
 
-نسخه PHP باید با کدهای پروژه سازگار باشد.
+## 🚀 Installation & Setup
 
----
-
-## 🚀 راهنمای نصب و اجرا
-
-### روش اول: اجرای پروژه با XAMPP
-
-**مرحله ۱ — دریافت پروژه**
-
-مخزن را با دستور زیر دریافت کنید:
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/hosseindevveloper911/rahyar-saas.git
 ```
 
-یا از گزینه Code در GitHub فایل ZIP پروژه را دریافت کنید.
+### 2. Move the Project
 
-**مرحله ۲ — انتقال فایل‌ها**
-
-پوشه پروژه را در مسیر زیر قرار دهید:
+For XAMPP, place the project inside:
 
 ```text
 C:\xampp\htdocs\rahyar-saas
 ```
 
-**مرحله ۳ — راه‌اندازی Apache**
+### 3. Start Apache
 
-برنامه XAMPP Control Panel را اجرا کنید و سرویس Apache را Start کنید.
+Open XAMPP Control Panel and start Apache.
 
-**مرحله ۴ — بررسی تنظیمات**
+### 4. Configure the Application
 
-فایل نمونه تنظیمات را بررسی کنید:
+Review the project's configuration requirements.
 
-```text
-config.example.php
-```
+Create your local configuration file using the provided example configuration, if applicable.
 
-در صورت نیاز، آن را طبق ساختار تنظیمات برنامه به فایل زیر تبدیل کنید:
+Never publish private credentials or production configuration files.
 
-```text
-config.php
-```
+### 5. Configure the Database
 
-مقادیر موردنیاز را مطابق توضیحات داخل فایل تنظیمات وارد کنید.
+Make sure the required PHP SQLite extensions are enabled.
 
-**مرحله ۵ — بررسی پایگاه داده**
+Ensure that the application's data directory has the required write permissions.
 
-اطمینان حاصل کنید که افزونه PDO SQLite در PHP فعال است و پوشه موردنیاز برای ذخیره اطلاعات، دسترسی نوشتن دارد.
+Follow the database initialization procedure provided by the project source code.
 
-اگر پروژه نیازمند راه‌اندازی اولیه دیتابیس است، مراحل تعریف‌شده در کد یا مستندات نصب آن را اجرا کنید.
+### 6. Run RAHYAR
 
-**مرحله ۶ — اجرای برنامه**
-
-مرورگر را باز کنید و آدرس زیر را وارد کنید:
+Open your browser and visit:
 
 ```text
 http://localhost/rahyar-saas/
 ```
 
-اکنون می‌توانید برنامه را در محیط محلی اجرا کنید.
+RAHYAR should now be accessible in your local development environment.
 
----
+## 🗄️ Database
 
-## 🗄️ پایگاه داده
+RAHYAR uses SQLite for database storage.
 
-راهیار از SQLite برای ذخیره‌سازی اطلاعات استفاده می‌کند.
+Database configuration and initialization should follow the application's internal configuration.
 
-فایل‌ها و اطلاعات پایگاه داده باید در مسیر مناسب پروژه نگهداری شوند.
+**Important:** Never upload private databases or real user information to a public repository.
 
-نکات مهم:
+## 🔐 Security
 
-- از اطلاعات کاربران محافظت کنید.
-- از دیتابیس نسخه پشتیبان تهیه کنید.
-- فایل دیتابیس واقعی و اطلاعات خصوصی را در مخزن عمومی منتشر نکنید.
-- مجوزهای دسترسی پوشه داده را بررسی کنید.
+Security recommendations:
 
----
+- Keep credentials private.
+- Never publish API keys or passwords.
+- Exclude private configuration files from Git.
+- Protect database files and user information.
+- Use secure database queries.
+- Restrict administrative access.
+- Use HTTPS in production environments.
+- Maintain regular database backups.
 
-## 🔐 نکات امنیتی
+## 🌐 Deployment
 
-برای استفاده امن از پروژه:
+For production deployment:
 
-- اطلاعات ورود و رمزهای عبور را در GitHub منتشر نکنید.
-- کلیدهای API را در فایل‌های عمومی قرار ندهید.
-- فایل‌های تنظیمات خصوصی را از Git خارج کنید.
-- از Prepared Statements برای عملیات پایگاه داده استفاده کنید.
-- دسترسی به پنل مدیریت را کنترل کنید.
-- در محیط عملیاتی از HTTPS استفاده کنید.
-- از اطلاعات پایگاه داده نسخه پشتیبان داشته باشید.
+1. Prepare a compatible PHP hosting environment.
+2. Upload the application files.
+3. Configure the application.
+4. Initialize the database.
+5. Configure file permissions.
+6. Configure the domain and web server.
+7. Enable HTTPS.
+8. Test application functionality.
 
----
+## 📌 Project Status
 
-## 🌐 انتشار روی هاست
+**Development Status:** Under Development
 
-برای راه‌اندازی در محیط واقعی:
+RAHYAR is an evolving project, with future improvements and additional capabilities planned.
 
-1. هاست سازگار با PHP و SQLite تهیه کنید.
-2. فایل‌های پروژه را در مسیر مناسب هاست قرار دهید.
-3. تنظیمات خصوصی برنامه را ایجاد کنید.
-4. دسترسی نوشتن پوشه داده را بررسی کنید.
-5. تنظیمات Apache و فایل `.htaccess` را بررسی کنید.
-6. آدرس دامنه را به پروژه متصل کنید.
-7. HTTPS را فعال کنید.
-8. عملکرد برنامه را در محیط واقعی بررسی کنید.
-
----
-
-## 📌 وضعیت توسعه پروژه
-
-RAHYAR یک پروژه در حال توسعه است.
-
-قابلیت‌ها و بهبودهای جدید می‌توانند در نسخه‌های آینده اضافه شوند.
-
----
-
-## 👨‍💻 توسعه‌دهنده
+## 👨‍💻 Developer
 
 **Hossein**
 
 Full-Stack Web Developer
 
-- GitHub: https://github.com/hosseindevveloper911
+- GitHub: [hosseindevveloper911](https://github.com/hosseindevveloper911)
 - Email: hosseincode127@gmail.com
 
----
+## 📬 Contact
 
-## 📬 ارتباط و پیشنهادها
-
-برای گزارش مشکلات، پیشنهاد قابلیت‌های جدید یا همکاری می‌توانید از بخش Issues مخزن GitHub استفاده کنید.
+For suggestions, bug reports, and collaboration opportunities, please use the GitHub Issues section.
 
 ---
 
@@ -277,5 +197,5 @@ Full-Stack Web Developer
   <br>
   Your Life, Better Organized.
   <br><br>
-  Built with ❤️ by Hossein
+  Developed with ❤️ by Hossein
 </p>
