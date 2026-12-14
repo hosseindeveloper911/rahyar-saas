@@ -39,6 +39,35 @@ The project aims to bring essential productivity tools together in one unified p
 Explore the complete collection of RAHYAR screenshots:
 
 **[📸 View All Project Screenshots](screenshots/)**
+<h2 align="center">📸 RAHYAR — Project Gallery</h2>
+
+<p align="center">
+  A visual overview of RAHYAR
+</p>
+
+<p align="center">
+  <img src="./screenshots/
+Screenshot 2026-12-14 071251.png" width="48%">
+  <img src="./screenshots/
+Screenshot 2026-12-14 071446.png" width="48%">
+</p>
+
+<p align="center">
+  <img src="./screenshots/
+Screenshot 2026-12-14 071637.png" width="48%">
+  <img src="./screenshots/
+Screenshot 2026-12-14 071712.png" width="48%">
+</p>
+
+<p align="center">
+  <img src="./screenshots/
+Screenshot 2026-12-14 071754.png" width="48%">
+  <img src="./screenshots/Screenshot 2026-12-14 071829.png" width="48%">
+ <img src="./screenshots/
+Screenshot 2026-12-14 071807.png" width="48%">
+
+
+</p>
 
 All project screenshots are available in the `screenshots` directory.
 
